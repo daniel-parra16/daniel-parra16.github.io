@@ -249,6 +249,8 @@ header h2 {
 .divider {
     border: none;
     border-top: 1px solid var(--border);
+    max-width: 1100px;
+    margin: auto;
 }
 
 /* — ABOUT — */
@@ -382,7 +384,7 @@ header h2 {
     font-size: 0.65rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--accent3);
+    color: var(--card-accent, var(--accent3));
     margin-bottom: 1rem;
 }
 
@@ -390,7 +392,7 @@ header h2 {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: var(--accent3);
+    background: var(--card-accent, var(--accent3));
     animation: pulse 2s infinite;
 }
 
@@ -465,6 +467,11 @@ header h2 {
     padding: 0.2rem 0.6rem;
     border-radius: 3px;
     font-family: var(--mono-font);
+    color: var(--card-accent, var(--accent));
+    background: rgba(56, 189, 248, 0.1);
+    background: color-mix(in srgb, var(--card-accent, var(--accent)) 10%, transparent);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border: 1px solid color-mix(in srgb, var(--card-accent, var(--accent)) 22%, transparent);
 }
 
 /* — EXPERIENCE — */
@@ -663,5 +670,141 @@ header h2 {
         flex-direction: column;
         gap: 0.5rem;
         text-align: center;
+    }
+}
+
+/* — EXTRAS — */
+::selection {
+    background: rgba(56, 189, 248, 0.3);
+    color: #fff;
+}
+
+a:focus-visible,
+.btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.nav-logo {
+    text-decoration: none;
+}
+
+/* quote in About */
+.quote {
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+    border-left: 2px solid var(--accent);
+    background: rgba(56, 189, 248, 0.05);
+    border-radius: 0 6px 6px 0;
+    font-family: var(--heading-font);
+    font-size: 1.05rem;
+    color: #fff;
+    line-height: 1.5;
+}
+
+/* highlighted (core) tags + legend */
+.tag.core {
+    background: rgba(56, 189, 248, 0.16);
+    border-color: rgba(56, 189, 248, 0.5);
+    color: #fff;
+}
+
+.skill-group.learning {
+    border-color: rgba(52, 211, 153, 0.25);
+}
+
+.skill-group.learning .skill-group-label {
+    color: var(--accent3);
+}
+
+.skill-group.learning .tag {
+    background: rgba(52, 211, 153, 0.07);
+    border-color: rgba(52, 211, 153, 0.25);
+}
+
+.skills-legend {
+    margin-top: 1.5rem;
+    font-size: 0.72rem;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.skills-legend .tag {
+    flex-shrink: 0;
+}
+
+/* project repo links */
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 1.25rem;
+}
+
+.repo-link {
+    font-size: 0.72rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--card-accent, var(--accent));
+    border: 1px solid var(--card-accent, var(--accent));
+    transition: background 0.2s, transform 0.2s;
+}
+
+.repo-link:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateY(-2px);
+}
+
+/* experience details */
+.exp-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.9rem;
+}
+
+.exp-stack .tag {
+    font-size: 0.66rem;
+    padding: 0.2rem 0.55rem;
+}
+
+.exp-current {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--accent3);
+}
+
+.exp-current .status-dot {
+    --card-accent: var(--accent3);
+}
+
+/* education */
+.edu-title {
+    font-family: var(--heading-font);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+    margin-bottom: 0.4rem;
+}
+
+.edu-meta {
+    font-size: 0.75rem;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
     }
 }

@@ -1,21 +1,44 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Daniel Parra | Full Stack Developer</title>
+    <meta name="description"
+        content="Daniel Parra, Full Stack Developer from Soacha, Colombia. 2+ years building web applications with Yii2, Vue, React and Spring Boot. Growing toward cloud, data science and AI.">
+    <meta name="theme-color" content="#060a12">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Daniel Parra | Full Stack Developer">
+    <meta property="og:description"
+        content="Full Stack Developer with 2+ years of experience. Yii2, Vue, React, Spring Boot. Growing toward cloud, data science and AI.">
+    <meta property="og:url" content="https://daniel-parra16.github.io/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <!-- Fonts used by style.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <nav>
-        <div class="nav-logo">DP.</div>
+        <a href="#" class="nav-logo">DP.</a>
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Stack</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
@@ -25,8 +48,8 @@
         <h1><span class="name-highlight">Daniel Parra</span><br>Ruiz</h1>
         <h2>Full Stack Developer</h2>
         <p class="hero-desc">
-            Building enterprise-grade web applications with 1+ year of real-world experience.
-            Focused on scalable systems, clean architecture, and meaningful software.
+            Building web applications with 2+ years of real-world experience, from enterprise systems to my own
+            products. Always curious about how things work, and growing toward cloud, data science and AI.
         </p>
         <div class="hero-cta">
             <a href="#projects" class="btn btn-primary">View Projects</a>
@@ -42,38 +65,49 @@
             <div class="about-grid">
                 <div class="about-text">
                     <p>
-                        I'm a software developer trained at SENA with real-world experience in enterprise environments.
-                        I've contributed to internal process optimization systems and company web platforms, improving
-                        efficiency and operational performance.
+                        I'm a full stack developer from Soacha, Colombia. I hold a SENA technician degree in software
+                        development and I'm currently finishing my Technology degree in Software Analysis and
+                        Development.
                     </p>
                     <p>
-                        Currently pursuing a Technology degree in Software Analysis and Development.
-                        Passionate about scalable systems, backend architecture, and modern web applications.
+                        I don't have a software engineering degree, but I perform well across many areas: full stack
+                        development, relational and NoSQL databases, networking, server port configuration and AWS
+                        (mostly EC2). What drives me is understanding how things work and what it takes to reach a
+                        result.
                     </p>
+                    <p>
+                        Next up: cloud, data science and AI, with certifications in progress. Outside of code I enjoy
+                        sports and the gym, and learning about completely different fields. Fun fact: I scored 313 on
+                        the 2023 ICFES, the best result at my school and above that year's average. My English is B1
+                        and improving.
+                    </p>
+                    <div class="quote">
+                        "The title doesn't define me, what I build and what I learn every day does."
+                    </div>
                 </div>
                 <div class="about-stats">
                     <div class="stat-card">
-                        <div class="stat-number">1+</div>
-                        <div class="stat-label">Year of professional experience</div>
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Years of professional experience</div>
                     </div>
                     <div class="stat-card">
                         <div class="stat-number">3</div>
                         <div class="stat-label">Projects in active development</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number">2</div>
-                        <div class="stat-label">Enterprise companies</div>
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Companies and clients worked with</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number">6+</div>
-                        <div class="stat-label">Technologies mastered</div>
+                        <div class="stat-number">8</div>
+                        <div class="stat-label">Core technologies I use daily</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <hr class="divider" style="max-width:1100px;margin:auto;padding:0 3rem;">
+    <hr class="divider">
 
     <!-- SKILLS -->
     <section id="skills">
@@ -84,9 +118,10 @@
                 <div class="skill-group">
                     <div class="skill-group-label">Frontend</div>
                     <div class="skill-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">Vue 2</span>
-                        <span class="tag">Vuetify</span>
+                        <span class="tag core">React</span>
+                        <span class="tag core">Vue 2</span>
+                        <span class="tag core">Vuetify</span>
+                        <span class="tag">Angular</span>
                         <span class="tag">JavaScript</span>
                         <span class="tag">TypeScript</span>
                         <span class="tag">HTML5</span>
@@ -96,17 +131,20 @@
                 <div class="skill-group">
                     <div class="skill-group-label">Backend</div>
                     <div class="skill-tags">
-                        <span class="tag">Spring Boot</span>
-                        <span class="tag">Yii2</span>
+                        <span class="tag core">Spring Boot</span>
+                        <span class="tag core">Yii2</span>
+                        <span class="tag">Java</span>
+                        <span class="tag">PHP</span>
                         <span class="tag">REST APIs</span>
+                        <span class="tag">Token-based security</span>
                     </div>
                 </div>
                 <div class="skill-group">
                     <div class="skill-group-label">Databases</div>
                     <div class="skill-tags">
-                        <span class="tag">MySQL</span>
-                        <span class="tag">PostgreSQL</span>
-                        <span class="tag">MongoDB</span>
+                        <span class="tag core">MySQL</span>
+                        <span class="tag core">PostgreSQL</span>
+                        <span class="tag core">MongoDB</span>
                     </div>
                 </div>
                 <div class="skill-group">
@@ -114,15 +152,47 @@
                     <div class="skill-tags">
                         <span class="tag">Git</span>
                         <span class="tag">GitHub</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">CI/CD</span>
                         <span class="tag">Agile</span>
                         <span class="tag">Jira</span>
                     </div>
                 </div>
+                <div class="skill-group">
+                    <div class="skill-group-label">Cloud & Networking</div>
+                    <div class="skill-tags">
+                        <span class="tag">AWS EC2</span>
+                        <span class="tag">Networking</span>
+                        <span class="tag">Server port configuration</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-label">Testing & Data</div>
+                    <div class="skill-tags">
+                        <span class="tag">Unit testing</span>
+                        <span class="tag">E2E testing</span>
+                        <span class="tag">Load testing</span>
+                        <span class="tag">Power BI</span>
+                    </div>
+                </div>
+                <div class="skill-group learning">
+                    <div class="skill-group-label">Currently learning</div>
+                    <div class="skill-tags">
+                        <span class="tag">Cloud (AWS)</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Data Science</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">AI</span>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-legend">
+                <span class="tag core">Highlighted</span> My daily-driver stack
             </div>
         </div>
     </section>
 
-    <hr class="divider" style="max-width:1100px;margin:auto;padding:0 3rem;">
+    <hr class="divider">
 
     <!-- PROJECTS -->
     <section id="projects">
@@ -150,77 +220,71 @@
                         <li><span class="feature-dot"></span>Animal health history tracking</li>
                     </ul>
                     <div class="project-stack">
-                        <span class="stack-tag"
-                            style="background:rgba(52,211,153,0.1);color:#34d399;border:1px solid rgba(52,211,153,0.2);">Yii2</span>
-                        <span class="stack-tag"
-                            style="background:rgba(52,211,153,0.1);color:#34d399;border:1px solid rgba(52,211,153,0.2);">Vue
-                            2</span>
-                        <span class="stack-tag"
-                            style="background:rgba(52,211,153,0.1);color:#34d399;border:1px solid rgba(52,211,153,0.2);">MySQL</span>
+                        <span class="stack-tag">Yii2</span>
+                        <span class="stack-tag">Vue 2</span>
+                        <span class="stack-tag">MySQL</span>
                     </div>
                 </div>
 
-                <!-- Automotriz -->
+                <!-- Automotive -->
                 <div class="project-card" style="--card-accent: #f59e0b;">
                     <div class="project-status">
-                        <span class="status-dot" style="background:#f59e0b;"></span>
+                        <span class="status-dot"></span>
                         In Development
                     </div>
                     <div class="project-icon">🔧</div>
                     <h3 class="project-title">INNO-GARAGE System</h3>
                     <p class="project-desc">
-                        An end-to-end automotive workshop management system designed to streamline operations from
-                        vehicle intake to final invoice.
+                        An automotive workshop management system that centralizes internal information, employees and
+                        customers. Frontend and backend live in separate repositories and talk to each other through
+                        token-based security.
                     </p>
                     <ul class="project-features">
-                        <li><span class="feature-dot" style="background:#f59e0b;"></span>Customer & vehicle registration
-                        </li>
-                        <li><span class="feature-dot" style="background:#f59e0b;"></span>Parts inventory control</li>
-                        <li><span class="feature-dot" style="background:#f59e0b;"></span>Work orders management</li>
-                        <li><span class="feature-dot" style="background:#f59e0b;"></span>Quotes & billing generation
-                        </li>
+                        <li><span class="feature-dot"></span>Customers & their linked vehicles</li>
+                        <li><span class="feature-dot"></span>Appointment scheduling</li>
+                        <li><span class="feature-dot"></span>Quotes & work orders</li>
+                        <li><span class="feature-dot"></span>Parts inventory control</li>
+                        <li><span class="feature-dot"></span>Email notifications</li>
                     </ul>
+                    <div class="project-links">
+                        <a class="repo-link" href="https://github.com/daniel-parra16/SENA-INNO_GARAGE-FRONT"
+                            target="_blank" rel="noopener">Frontend repo ↗</a>
+                        <a class="repo-link" href="https://github.com/daniel-parra16/SENA-INNO_GARAGE-BACK"
+                            target="_blank" rel="noopener">Backend repo ↗</a>
+                    </div>
                     <div class="project-stack">
-                        <span class="stack-tag"
-                            style="background:rgba(245,158,11,0.1);color:#f59e0b;border:1px solid rgba(245,158,11,0.2);">Spring
-                            Boot</span>
-                        <span class="stack-tag"
-                            style="background:rgba(245,158,11,0.1);color:#f59e0b;border:1px solid rgba(245,158,11,0.2);">React</span>
-                        <span class="stack-tag"
-                            style="background:rgba(245,158,11,0.1);color:#f59e0b;border:1px solid rgba(245,158,11,0.2);">MongoDB</span>
+                        <span class="stack-tag">Spring Boot</span>
+                        <span class="stack-tag">React</span>
+                        <span class="stack-tag">MongoDB</span>
                     </div>
                 </div>
 
-                <!-- Escolar -->
+                <!-- Medical -->
                 <div class="project-card" style="--card-accent: #818cf8;">
                     <div class="project-status">
-                        <span class="status-dot" style="background:#818cf8;"></span>
+                        <span class="status-dot"></span>
                         In Development
                     </div>
-                    <div class="project-icon">🎓</div>
-                    <h3 class="project-title">Cognitio Platform</h3>
+                    <div class="project-icon">🩺</div>
+                    <h3 class="project-title">Vital Node</h3>
                     <p class="project-desc">
-                        A school management platform that centralizes academic operations and bridges communication
-                        between students, teachers, and parents.
+                        A management platform for small medical offices, focused on making appointment booking fast
+                        and organized for every person involved.
                     </p>
                     <ul class="project-features">
-                        <li><span class="feature-dot" style="background:#818cf8;"></span>Grade & assessment tracking
-                        </li>
-                        <li><span class="feature-dot" style="background:#818cf8;"></span>Attendance management</li>
-                        <li><span class="feature-dot" style="background:#818cf8;"></span>Parent communication portal
-                        </li>
-                        <li><span class="feature-dot" style="background:#818cf8;"></span>Schedules & student portal</li>
+                        <li><span class="feature-dot"></span>Fast, low-friction appointment booking</li>
+                        <li><span class="feature-dot"></span>Multiple user roles</li>
+                        <li><span class="feature-dot"></span>Built for small medical offices</li>
                     </ul>
+                    <div class="project-links">
+                        <a class="repo-link" href="https://github.com/daniel-parra16/vitalNodeFront" target="_blank"
+                            rel="noopener">Frontend repo ↗</a>
+                        <a class="repo-link" href="https://github.com/daniel-parra16/vitalNodeBack" target="_blank"
+                            rel="noopener">Backend repo ↗</a>
+                    </div>
                     <div class="project-stack">
-                        <span class="stack-tag"
-                            style="background:rgba(129,140,248,0.1);color:#818cf8;border:1px solid rgba(129,140,248,0.2);">Spring
-                            Boot</span>
-                        <span class="stack-tag"
-                            style="background:rgba(129,140,248,0.1);color:#818cf8;border:1px solid rgba(129,140,248,0.2);">React</span>
-                        <span class="stack-tag"
-                            style="background:rgba(129,140,248,0.1);color:#818cf8;border:1px solid rgba(129,140,248,0.2);">TypeScript</span>
-                        <span class="stack-tag"
-                            style="background:rgba(129,140,248,0.1);color:#818cf8;border:1px solid rgba(129,140,248,0.2);">PostgreSQL</span>
+                        <span class="stack-tag">Spring Boot</span>
+                        <span class="stack-tag">Java</span>
                     </div>
                 </div>
 
@@ -228,7 +292,7 @@
         </div>
     </section>
 
-    <hr class="divider" style="max-width:1100px;margin:auto;padding:0 3rem;">
+    <hr class="divider">
 
     <!-- EXPERIENCE -->
     <section id="experience">
@@ -238,26 +302,70 @@
             <div class="experience-list">
 
                 <div class="experience-item">
-                    <div class="exp-year">10-2024 / 04-2025</div>
+                    <div class="exp-year">10-2026 / Present</div>
                     <div>
-                        <div class="exp-company">GMóvil SAS</div>
-                        <div class="exp-role">Full Stack Developer · TransMilenio Project</div>
+                        <div class="exp-company">Periferia IT Group</div>
+                        <div class="exp-role">Pre-sales Intern · Technology degree internship</div>
                         <p class="exp-desc">
-                            Improved and optimized internal company processes by developing custom system features.
-                            Reduced manual workload and improved operational efficiency across key workflows.
+                            Preparing proposals for international clients. Built a Power BI dashboard that summarizes
+                            the information in each proposal and makes side-by-side comparisons easy.
                         </p>
+                        <div class="exp-stack">
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Proposals</span>
+                            <span class="tag">International clients</span>
+                        </div>
                     </div>
                 </div>
 
                 <div class="experience-item">
-                    <div class="exp-year">05-2025 / 11-2025</div>
+                    <div class="exp-year">04-2026 · ~1 month</div>
+                    <div>
+                        <div class="exp-company">SinapsisLab</div>
+                        <div class="exp-role">Independent project · Testing & documentation</div>
+                        <p class="exp-desc">
+                            Tested a banking module and wrote the end-user manual delivered to the client's customers.
+                        </p>
+                        <div class="exp-stack">
+                            <span class="tag">Testing</span>
+                            <span class="tag">User documentation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="exp-year">05-2025 / 10-2026</div>
                     <div>
                         <div class="exp-company">Innova SJ</div>
-                        <div class="exp-role">Full Stack Developer</div>
+                        <div class="exp-role">Full Stack Developer · Freelance</div>
                         <p class="exp-desc">
-                            Developed and enhanced internal company web systems, implementing new features
-                            and improving performance and usability for end users.
+                            Developed complete modules and adjustments requested by clients, improving performance
+                            and usability for end users of internal company web systems.
                         </p>
+                        <div class="exp-stack">
+                            <span class="tag">Yii2</span>
+                            <span class="tag">Vue 2</span>
+                            <span class="tag">Vuetify</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="exp-year">10-2024 / 04-2025</div>
+                    <div>
+                        <div class="exp-company">GMóvil SAS</div>
+                        <div class="exp-role">Full Stack Developer · Technician internship · TransMilenio Project</div>
+                        <p class="exp-desc">
+                            Improved and optimized internal company processes by developing custom system features.
+                            Reduced manual workload and improved operational efficiency across key workflows.
+                        </p>
+                        <div class="exp-stack">
+                            <span class="tag">Yii2</span>
+                            <span class="tag">Vue 2</span>
+                            <span class="tag">Vuetify</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
                     </div>
                 </div>
 
@@ -265,7 +373,39 @@
         </div>
     </section>
 
-    <hr class="divider" style="max-width:1100px;margin:auto;padding:0 3rem;">
+    <hr class="divider">
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <div class="container">
+            <div class="section-label">Education</div>
+            <h2 class="section-title">Always learning</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <div class="skill-group-label">In progress</div>
+                    <div class="edu-title">Technology degree in Software Analysis and Development</div>
+                    <p class="edu-meta">SENA · currently in the internship stage</p>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-label">Completed</div>
+                    <div class="edu-title">Technician in Software Development</div>
+                    <p class="edu-meta">SENA</p>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-group-label">Certified</div>
+                    <div class="edu-title">Cybersecurity bootcamp</div>
+                    <p class="edu-meta">Certification earned</p>
+                </div>
+                <div class="skill-group learning">
+                    <div class="skill-group-label">Working on</div>
+                    <div class="edu-title">AI, Cloud and Data Science certifications</div>
+                    <p class="edu-meta">The path toward machine learning and cloud infrastructure</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divider">
 
     <!-- CONTACT -->
     <section id="contact">
@@ -275,7 +415,7 @@
             <div class="contact-grid">
                 <div class="contact-text">
                     <p>
-                        I'm open to new opportunities, collaborations, or just a good conversation about tech.
+                        I'm open to jobs, freelance work, collaborations, or just a good conversation about tech.
                         Feel free to reach out through any of the channels below.
                     </p>
                     <a href="mailto:danielestebanparraruiz22@gmail.com" class="btn btn-primary">Send an email →</a>
@@ -288,7 +428,7 @@
                             danielestebanparraruiz22@gmail.com
                         </span>
                     </a>
-                    <a href="https://github.com/daniel-parra16" target="_blank" class="contact-link">
+                    <a href="https://github.com/daniel-parra16" target="_blank" rel="noopener" class="contact-link">
                         <span class="contact-link-icon">⌨️</span>
                         <span>
                             <span class="contact-link-label">GitHub</span>
@@ -296,7 +436,7 @@
                         </span>
                     </a>
                     <a href="https://www.linkedin.com/in/daniel-esteban-parra-ruiz-41b249363/" target="_blank"
-                        class="contact-link">
+                        rel="noopener" class="contact-link">
                         <span class="contact-link-icon">💼</span>
                         <span>
                             <span class="contact-link-label">LinkedIn</span>
@@ -310,7 +450,7 @@
 
     <footer>
         <span>© 2026 Daniel Parra</span>
-        <span>Built with 🤍 · Bogotá, Colombia</span>
+        <span>Built with 🤍 · Soacha, Colombia</span>
     </footer>
 
 </body>
